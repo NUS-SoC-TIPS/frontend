@@ -61,7 +61,12 @@ export const TasksBreakdownPage = ({
                 Email Us
               </Button>
             )}
-            <Button onClick={(): void => navigate(TASKS)} variant="secondary">
+            <Button
+              onClick={(): void => {
+                navigate(TASKS);
+              }}
+              variant="secondary"
+            >
               Back to Cohorts
             </Button>
           </Stack>

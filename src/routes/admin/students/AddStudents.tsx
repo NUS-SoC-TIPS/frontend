@@ -149,7 +149,9 @@ export const AddStudents = (): ReactElement<void, typeof Page> => {
       <Dashboard
         actions={
           <Button
-            onClick={(): void => navigate(`${VIEW_COHORT}/${id}`)}
+            onClick={(): void => {
+              navigate(`${VIEW_COHORT}/${id}`);
+            }}
             variant="secondary"
           >
             Back to Cohort

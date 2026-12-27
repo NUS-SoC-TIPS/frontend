@@ -311,13 +311,17 @@ export const ViewCohort = (): ReactElement<void, typeof ViewCohortPage> => {
           </Flex>
         </Stack>
         <StudentTable
-          onAdd={(): void => navigate(`${ADD_STUDENTS}/${id}`)}
+          onAdd={(): void => {
+            navigate(`${ADD_STUDENTS}/${id}`);
+          }}
           students={cohort.students}
         />
         <WindowTable
           onAdd={onAddWindow}
           onEdit={onEditWindow}
-          onView={(id: number): void => navigate(`${VIEW_WINDOW}/${id}`)}
+          onView={(id: number): void => {
+            navigate(`${VIEW_WINDOW}/${id}`);
+          }}
           windows={cohort.windows}
         />
       </Stack>

@@ -22,7 +22,12 @@ export const AdminPage = ({
     <Page>
       <Dashboard
         actions={
-          <Button onClick={(): void => navigate(ADD_COHORT)} variant="primary">
+          <Button
+            onClick={(): void => {
+              navigate(ADD_COHORT);
+            }}
+            variant="primary"
+          >
             Add Cohort
           </Button>
         }

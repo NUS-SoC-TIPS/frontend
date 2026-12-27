@@ -23,7 +23,12 @@ export const PastSubmissionPage = ({
     <Page>
       <Dashboard
         actions={
-          <Button onClick={(): void => navigate(QUESTIONS)} variant="secondary">
+          <Button
+            onClick={(): void => {
+              navigate(QUESTIONS);
+            }}
+            variant="secondary"
+          >
             Back to Questions
           </Button>
         }

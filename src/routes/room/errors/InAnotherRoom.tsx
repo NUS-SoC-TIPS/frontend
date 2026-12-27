@@ -17,7 +17,9 @@ export const InAnotherRoom = (): ReactElement<typeof RoomPage> => {
       <Modal
         actions={
           <Button
-            onClick={(): void => navigate(`${ROOM}/${userActualSlug}`)}
+            onClick={(): void => {
+              navigate(`${ROOM}/${userActualSlug}`);
+            }}
             variant="primary"
           >
             Resume Your Room

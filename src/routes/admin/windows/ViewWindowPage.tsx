@@ -28,7 +28,9 @@ export const ViewWindowPage = ({
             isDisabled={cohortId == null}
             onClick={
               cohortId != null
-                ? (): void => navigate(`${VIEW_COHORT}/${cohortId}`)
+                ? (): void => {
+                    navigate(`${VIEW_COHORT}/${cohortId}`);
+                  }
                 : undefined
             }
             variant="secondary"

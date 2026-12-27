@@ -17,7 +17,9 @@ export const QuestionsPage = ({
       <Dashboard
         actions={
           <Button
-            onClick={(): void => navigate(ADD_QUESTION)}
+            onClick={(): void => {
+              navigate(ADD_QUESTION);
+            }}
             variant="primary"
           >
             Add Question

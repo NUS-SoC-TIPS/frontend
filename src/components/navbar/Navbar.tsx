@@ -78,7 +78,9 @@ export const Navbar = (): ReactElement<typeof Box> => {
                   aria-current={isOnQuestionTab ? 'page' : undefined}
                   border="none"
                   isActive={isOnQuestionTab}
-                  onClick={(): void => navigate(QUESTIONS)}
+                  onClick={(): void => {
+                    navigate(QUESTIONS);
+                  }}
                 >
                   Questions
                 </Button>
@@ -86,7 +88,9 @@ export const Navbar = (): ReactElement<typeof Box> => {
                   aria-current={isOnInterviewsTab ? 'page' : undefined}
                   border="none"
                   isActive={isOnInterviewsTab}
-                  onClick={(): void => navigate(INTERVIEWS)}
+                  onClick={(): void => {
+                    navigate(INTERVIEWS);
+                  }}
                 >
                   Interviews
                 </Button>
@@ -95,7 +99,9 @@ export const Navbar = (): ReactElement<typeof Box> => {
                     aria-current={isOnTasksTab ? 'page' : undefined}
                     border="none"
                     isActive={isOnTasksTab}
-                    onClick={(): void => navigate(TASKS)}
+                    onClick={(): void => {
+                      navigate(TASKS);
+                    }}
                   >
                     Tasks
                   </Button>
@@ -105,7 +111,9 @@ export const Navbar = (): ReactElement<typeof Box> => {
                     aria-current={isOnAdminTab ? 'page' : undefined}
                     border="none"
                     isActive={isOnAdminTab}
-                    onClick={(): void => navigate(ADMIN)}
+                    onClick={(): void => {
+                      navigate(ADMIN);
+                    }}
                   >
                     Admin
                   </Button>
@@ -125,7 +133,9 @@ export const Navbar = (): ReactElement<typeof Box> => {
                       border="none"
                       icon={<FiSettings fontSize="1.25rem" />}
                       isActive={isOnSettingsTab}
-                      onClick={(): void => navigate(SETTINGS)}
+                      onClick={(): void => {
+                        navigate(SETTINGS);
+                      }}
                     />
                   </ButtonGroup>
                   <UserPopover user={user} />
