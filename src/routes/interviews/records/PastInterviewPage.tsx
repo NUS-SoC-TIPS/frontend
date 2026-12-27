@@ -25,7 +25,9 @@ export const PastInterviewPage = ({
       <Dashboard
         actions={
           <Button
-            onClick={(): void => navigate(INTERVIEWS)}
+            onClick={(): void => {
+              navigate(INTERVIEWS);
+            }}
             variant="secondary"
           >
             Back to Interviews

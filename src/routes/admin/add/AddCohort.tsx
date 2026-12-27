@@ -68,7 +68,12 @@ export const AddCohort = (): ReactElement<void, typeof Page> => {
     <Page>
       <Dashboard
         actions={
-          <Button onClick={(): void => navigate(ADMIN)} variant="secondary">
+          <Button
+            onClick={(): void => {
+              navigate(ADMIN);
+            }}
+            variant="secondary"
+          >
             Back to Admin
           </Button>
         }

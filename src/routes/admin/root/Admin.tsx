@@ -66,7 +66,9 @@ export const Admin = (): ReactElement<typeof AdminPage> => {
     );
   }
 
-  const onView = (id: number): void => navigate(`${VIEW_COHORT}/${id}`);
+  const onView = (id: number): void => {
+    navigate(`${VIEW_COHORT}/${id}`);
+  };
 
   return (
     <AdminPage>

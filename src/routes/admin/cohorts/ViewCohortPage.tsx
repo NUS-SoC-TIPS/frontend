@@ -32,7 +32,12 @@ export const ViewCohortPage = ({
             >
               Rematch Windows
             </Button>
-            <Button onClick={(): void => navigate(ADMIN)} variant="secondary">
+            <Button
+              onClick={(): void => {
+                navigate(ADMIN);
+              }}
+              variant="secondary"
+            >
               Back to Admin
             </Button>
           </HStack>

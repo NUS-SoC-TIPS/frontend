@@ -21,7 +21,9 @@ export const InAnotherTab = (): ReactElement<typeof RoomPage> => {
               Refresh
             </Button>
             <Button
-              onClick={(): void => navigate(INTERVIEWS)}
+              onClick={(): void => {
+                navigate(INTERVIEWS);
+              }}
               variant="primary"
             >
               Back to Home

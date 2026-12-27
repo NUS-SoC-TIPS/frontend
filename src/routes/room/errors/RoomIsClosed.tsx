@@ -13,7 +13,12 @@ export const RoomIsClosed = (): ReactElement<typeof RoomPage> => {
     <RoomPage>
       <Modal
         actions={
-          <Button onClick={(): void => navigate(INTERVIEWS)} variant="primary">
+          <Button
+            onClick={(): void => {
+              navigate(INTERVIEWS);
+            }}
+            variant="primary"
+          >
             Back to Home
           </Button>
         }
