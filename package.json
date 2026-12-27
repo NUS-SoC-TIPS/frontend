@@ -62,7 +62,7 @@
     "react-dropzone": "^14.2.3",
     "react-icons": "^5.2.1",
     "react-redux": "^8.0.5",
-    "react-router-dom": "7.18.3",
+    "react-router-dom": "7.18.5",
     "socket.io-client": "^4.7.5",
     "vite": "6.4.6",
     "vite-tsconfig-paths": "^4.3.2",
@@ -161,7 +161,7 @@
     "brace-expansion@npm:^2.0.1": "npm:2.1.7",
     "cross-spawn": "npm:7.1.1",
     "flatted": "npm:3.4.2",
-    "follow-redirects": "npm:1.16.0",
+    "follow-redirects": "npm:1.16.2",
     "form-data": "npm:4.0.6",
     "glob@npm:^10.2.2": "npm:10.5.0",
     "glob@npm:^10.3.10": "npm:10.5.0",
@@ -189,7 +189,7 @@
     "picomatch@npm:^3.0.1": "npm:3.0.2",
     "postcss": "npm:8.5.23",
     "protobufjs": "npm:7.6.6",
-    "react-router": "npm:7.18.3",
+    "react-router": "npm:7.18.5",
     "rollup": "npm:4.59.0",
     "semver@npm:2 || 3 || 4 || 5": "npm:5.7.3",
     "semver@npm:^7.3.4": "npm:7.8.6",
@@ -201,10 +201,11 @@
     "socket.io-parser": "npm:4.2.7",
     "socks": "npm:2.8.9",
     "source-map-js": "npm:1.2.2",
-    "tmp@npm:^0.0.33": "npm:0.2.6",
+    "tmp@npm:^0.0.33": "npm:0.2.7",
     "websocket-driver": "npm:0.8.3",
-    "ws": "npm:8.17.1",
-    "yaml@npm:^1.10.0": "npm:1.10.3"
+    "ws": "npm:8.23.0",
+    "yaml@npm:^1.10.0": "npm:1.10.3",
+    "@babel/runtime": "npm:7.26.10"
   },
   "packageManager": "yarn@4.2.2"
 }
