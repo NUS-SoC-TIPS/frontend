@@ -172,7 +172,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@agora-js/shared", "npm:4.20.2"],\
           ["axios", "npm:1.22.0"],\
-          ["ua-parser-js", "npm:0.7.38"]\
+          ["ua-parser-js", "npm:0.7.42"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -4096,7 +4096,7 @@ const RAW_RUNTIME_STATE =
           ["@firebase/logger", "npm:0.4.3"],\
           ["@firebase/util", "npm:1.10.1"],\
           ["@firebase/webchannel-wrapper", "npm:1.0.2"],\
-          ["@grpc/grpc-js", "npm:1.13.6"],\
+          ["@grpc/grpc-js", "npm:1.13.7"],\
           ["@grpc/proto-loader", "npm:0.7.13"],\
           ["@types/firebase__app", null],\
           ["tslib", "npm:2.6.2"]\
@@ -4116,7 +4116,7 @@ const RAW_RUNTIME_STATE =
           ["@firebase/logger", "npm:0.4.3"],\
           ["@firebase/util", "npm:1.10.1"],\
           ["@firebase/webchannel-wrapper", "npm:1.0.2"],\
-          ["@grpc/grpc-js", "npm:1.13.6"],\
+          ["@grpc/grpc-js", "npm:1.13.7"],\
           ["@grpc/proto-loader", "npm:0.7.13"],\
           ["@types/firebase__app", null],\
           ["tslib", "npm:2.6.2"]\
@@ -4796,10 +4796,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@grpc/grpc-js", [\
-      ["npm:1.13.6", {\
-        "packageLocation": "./.yarn/cache/@grpc-grpc-js-npm-1.13.6-5da055951d-6c664b1c45.zip/node_modules/@grpc/grpc-js/",\
+      ["npm:1.13.7", {\
+        "packageLocation": "./.yarn/cache/@grpc-grpc-js-npm-1.13.7-c34f3fea1d-8405a43492.zip/node_modules/@grpc/grpc-js/",\
         "packageDependencies": [\
-          ["@grpc/grpc-js", "npm:1.13.6"],\
+          ["@grpc/grpc-js", "npm:1.13.7"],\
           ["@grpc/proto-loader", "npm:0.7.15"],\
           ["@js-sdsl/ordered-map", "npm:4.4.2"]\
         ],\
@@ -6587,7 +6587,7 @@ const RAW_RUNTIME_STATE =
           ["agora-rte-extension", "npm:1.2.4"],\
           ["axios", "npm:1.22.0"],\
           ["formdata-polyfill", "npm:4.0.10"],\
-          ["ua-parser-js", "npm:0.7.38"],\
+          ["ua-parser-js", "npm:0.7.42"],\
           ["webrtc-adapter", "npm:8.2.0"]\
         ],\
         "linkType": "HARD"\
@@ -14070,10 +14070,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["ua-parser-js", [\
-      ["npm:0.7.38", {\
-        "packageLocation": "./.yarn/cache/ua-parser-js-npm-0.7.38-6dcd8631a2-011609d017.zip/node_modules/ua-parser-js/",\
+      ["npm:0.7.42", {\
+        "packageLocation": "./.yarn/cache/ua-parser-js-npm-0.7.42-35daace16c-5a7b281af8.zip/node_modules/ua-parser-js/",\
         "packageDependencies": [\
-          ["ua-parser-js", "npm:0.7.38"]\
+          ["ua-parser-js", "npm:0.7.42"]\
         ],\
         "linkType": "HARD"\
       }]\
